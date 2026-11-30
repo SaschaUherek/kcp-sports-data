@@ -1,20 +1,8 @@
 {
-  "updated": "2026-11-29T14:46:22.382Z",
+  "updated": "2026-11-30T17:50:20.594Z",
   "source": "api.jolpi.ca/ergast/f1/2026",
-  "count": 2,
+  "count": 1,
   "events": [
-    {
-      "sport": "f1",
-      "liga": "Formel 1",
-      "liga_kz": "f1",
-      "event": "Qatar Grand Prix · Rennen",
-      "location": "Lusail International Circuit, Lusail, Qatar",
-      "datum": "So., 29. Nov.",
-      "uhrzeit": "17:00",
-      "iso": "2026-11-29T16:00:00.000Z",
-      "ts": 1795968000,
-      "round": "22"
-    },
     {
       "sport": "f1",
       "liga": "Formel 1",
