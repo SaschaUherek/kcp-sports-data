@@ -1,19 +1,6 @@
 {
-  "updated": "2026-12-05T14:55:27.224Z",
+  "updated": "2026-12-06T14:53:57.905Z",
   "source": "api.jolpi.ca/ergast/f1/2026",
-  "count": 1,
-  "events": [
-    {
-      "sport": "f1",
-      "liga": "Formel 1",
-      "liga_kz": "f1",
-      "event": "Abu Dhabi Grand Prix · Rennen",
-      "location": "Yas Marina Circuit, Abu Dhabi, UAE",
-      "datum": "So., 06. Dez.",
-      "uhrzeit": "14:00",
-      "iso": "2026-12-06T13:00:00.000Z",
-      "ts": 1796562000,
-      "round": "23"
-    }
-  ]
+  "count": 0,
+  "events": []
 }
